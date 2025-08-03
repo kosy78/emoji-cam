@@ -26,9 +26,6 @@ A real-time web application that converts your webcam feed into emoji-based ASCI
 
 - **Frame Rate Limiting**: Processes frames at 10 FPS to maintain smooth performance
 - **Throttled Updates**: DOM updates are throttled to prevent UI blocking
-- **Efficient Sampling**: Uses step-based pixel sampling for faster processing
-- **Memory Management**: Proper cleanup of video streams and animation frames
-- **Responsive Scaling**: Automatically adjusts output resolution based on screen size
 
 ### Emoji Mapping
 
@@ -67,26 +64,6 @@ this.emojiMap = [
 ];
 ```
 
-### Performance Settings
-Adjust these variables in the constructor for different performance characteristics:
-
-```javascript
-this.frameInterval = 100; // Process every 100ms (10 FPS)
-this.outputWidth = 80;    // Default output width
-this.outputHeight = 60;   // Default output height
-```
-
-## 🛠️ Development
-
-### File Structure
-```
-camera-app/
-├── index.html      # Main HTML file
-├── styles.css      # CSS styling and responsive design
-├── script.js       # JavaScript application logic
-└── README.md       # This file
-```
-
 ### Running Locally
 
 1. Clone or download the files to your local machine
@@ -110,21 +87,6 @@ php -S localhost:8000
 
 Then access the application at `http://localhost:8000`
 
-## 🎨 Creative Uses
 
-- **Art Projects**: Create unique emoji art from your surroundings
-- **Social Media**: Generate interesting content for posts and stories
-- **Educational**: Demonstrate image processing and ASCII art concepts
-- **Entertainment**: Fun way to see yourself in emoji form
-
-## 📄 License
-
-This project is open source and available under the MIT License.
-
-## 🤝 Contributing
-
-Feel free to submit issues, feature requests, or pull requests to improve the application!
-
----
 
 **Enjoy creating emoji art with your webcam! 🎭📹** 
